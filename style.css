@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+header{
+      border: 2px solid rgb(55, 50, 50);
+      width: 100%;
+      height: 50px;
+      background-color: rgb(55, 50, 50) ;
+      display: grid;
+      grid-template-columns: 0.5fr 2fr 0.5fr;
+
+}
+
+.logo{
+    display: grid;
+    align-items: center;
+    justify-content: center;
+}
+.img{
+    height: 40px;
+    width: 40px; 
+    border-radius: 50%;
+}
+.navigation{
+   display: flex;
+   justify-content: center;
+  
+   align-items: center;
+   
+}
+a{
+    color: rgb(243, 243, 243);
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: x-large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   
+}
+.ourplatforms{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+   
+
+}
+.social{
+    width: 20px;
+    height: 20px;
+   margin: 0 10px;
+     
+}
+
+.li{
+    display: flex;
+    margin: 0 30px;
+    
+}
+main{
+   
+    
+    width: 100%;
+    height: 300px;
+    display: flex;
+}
+.bat{
+   margin: 0 30px;
+}
+.batcss{
+    padding: 10px;
+}
+.batpic{
+    width: 200px;
+    height: 300px;
+    border-radius: 20px;
+}
